@@ -4,6 +4,12 @@ Pro Image Cropper Plus v2.1.0 is a Python desktop application for **interactive 
 This repository contains the full source code, allowing you to customize **crop logic, UI layout, zoom handling, batch processing, and aspect ratio tools** for personal, professional, or learning purposes.
 
 ------------------------------------------------------------
+🌟 SCREENSHOT
+------------------------------------------------------------
+
+<img alt="Pro Image Cropper Plus Main Interface" src="https://github.com/rogers-cyber/ProImageCropperPlus/blob/main/ImageCropper%20-%20Main%20Interface.jpg" />
+
+------------------------------------------------------------
 🌟 FEATURES
 ------------------------------------------------------------
 
@@ -145,3 +151,4 @@ Website: https://matetools.gumroad.com
 Distributed as commercial source code.  
 You may use it for personal or commercial projects.  
 Redistribution, resale, or rebranding as a competing product is not allowed.
+
